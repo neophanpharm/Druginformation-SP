@@ -3,31 +3,27 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtual environments
+# Virtual environments & secrets
 .env
 .venv
 env/
 venv/
 ENV/
 
-# Temporary validation folders
-work/validation-*/
+# Logs & temporary files
+*.log
+*.tmp
 
 # Operating System files
 Thumbs.db
-Thumbs.db:encryptable
 ehthumbs.db
-ehthumbs_vista.db
 [Dd]esktop.ini
 .DS_Store
 
 # Microsoft Office temporary files
 ~$*
 
-# Remotion video studio
-video-studio/node_modules/
-video-studio/out/
-
-video-studio/public/audio/
-video-studio/public/music/
+# Local ad-hoc input documents (keep folder via .gitkeep, do not push local PDFs/ADR reports)
+Input/*
+!Input/.gitkeep
 
